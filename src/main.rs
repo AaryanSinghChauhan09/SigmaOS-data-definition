@@ -21,18 +21,23 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-data-definition <command>\n\
+const USAGE: &str = "usage: sigmaos-data-definition <command>\n\
          \n\
          commands:\n\
          \x20 add <file> <step> [step...]\n\
          \x20 list <file>\n\
          \x20 remove <file> <index>\n\
          \x20 run <file>\n\
-         \x20 clear <file>"
-    );
+         \x20 clear <file>";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn load(path: &Path) -> Result<Plan, ExitCode> {
@@ -47,7 +52,7 @@ fn save(plan: &Plan, path: &Path) -> Result<(), ExitCode> {
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.iter().any(|a| a == "--help" || a == "-h") {
-        usage();
+        help();
     }
     let Some((cmd, rest)) = args.split_first() else {
         usage();
