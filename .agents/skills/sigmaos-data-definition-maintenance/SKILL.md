@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-definition-maintenance
-description: Maintain SigmaOS-data-definition (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-data-definition (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-data-definition Maintenance & Parity Skill
