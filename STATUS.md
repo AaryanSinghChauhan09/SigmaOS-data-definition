@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Data definition component for SigmaOS (declared scaffold; see STATUS.md).
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-data-definition` · Version `0.1.0` · Kind `init_system` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
