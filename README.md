@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-data-catalog`
+
+Generated scaffold stub (generic named-entry registry); domain implementation lives in SigmaOS-data-catalog. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
