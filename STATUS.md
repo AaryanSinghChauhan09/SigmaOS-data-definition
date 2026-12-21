@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Data definition component for SigmaOS (declared scaffold; see STATUS.md).
+- **Description:** Scaffold stub — consolidated into SigmaOS-data-catalog.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-data-definition` · Version `0.1.0` · Kind `init_system` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
