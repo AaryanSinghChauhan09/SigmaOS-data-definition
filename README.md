@@ -1,6 +1,6 @@
 # SigmaOS-data-definition
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Scaffold stub — consolidated into SigmaOS-data-catalog
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~360 non-empty LOC
 - **Tests:** `tests/` present
